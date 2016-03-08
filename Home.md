@@ -1,3 +1,3 @@
 Welcome to the BRCybertron wiki!
 
-![](images/creation-matrix-screens.png)
+![](wiki/images/creation-matrix-screens.png)
